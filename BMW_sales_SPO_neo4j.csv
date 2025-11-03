@@ -1,0 +1,1001 @@
+Subject,Predicate,Object
+5 Series,has_year,2016
+5 Series,sold_in_region,Asia
+5 Series,has_color,Red
+5 Series,uses_fuel_type,Petrol
+5 Series,has_transmission,Manual
+5 Series,has_engine_size_L,3.5
+5 Series,has_mileage_KM,151748
+5 Series,has_price_USD,98740
+5 Series,has_sales_volume,8300
+5 Series,has_sales_classification,High
+i8,has_year,2013
+i8,sold_in_region,North America
+i8,has_color,Red
+i8,uses_fuel_type,Hybrid
+i8,has_transmission,Automatic
+i8,has_engine_size_L,1.6
+i8,has_mileage_KM,121671
+i8,has_price_USD,79219
+i8,has_sales_volume,3428
+i8,has_sales_classification,Low
+5 Series,has_year,2022
+5 Series,sold_in_region,North America
+5 Series,has_color,Blue
+5 Series,uses_fuel_type,Petrol
+5 Series,has_transmission,Automatic
+5 Series,has_engine_size_L,4.5
+5 Series,has_mileage_KM,10991
+5 Series,has_price_USD,113265
+5 Series,has_sales_volume,6994
+5 Series,has_sales_classification,Low
+X3,has_year,2024
+X3,sold_in_region,Middle East
+X3,has_color,Blue
+X3,uses_fuel_type,Petrol
+X3,has_transmission,Automatic
+X3,has_engine_size_L,1.7
+X3,has_mileage_KM,27255
+X3,has_price_USD,60971
+X3,has_sales_volume,4047
+X3,has_sales_classification,Low
+7 Series,has_year,2020
+7 Series,sold_in_region,South America
+7 Series,has_color,Black
+7 Series,uses_fuel_type,Diesel
+7 Series,has_transmission,Manual
+7 Series,has_engine_size_L,2.1
+7 Series,has_mileage_KM,122131
+7 Series,has_price_USD,49898
+7 Series,has_sales_volume,3080
+7 Series,has_sales_classification,Low
+5 Series,has_year,2017
+5 Series,sold_in_region,Middle East
+5 Series,has_color,Silver
+5 Series,uses_fuel_type,Diesel
+5 Series,has_transmission,Manual
+5 Series,has_engine_size_L,1.9
+5 Series,has_mileage_KM,171362
+5 Series,has_price_USD,42926
+5 Series,has_sales_volume,1232
+5 Series,has_sales_classification,Low
+i8,has_year,2022
+i8,sold_in_region,Europe
+i8,has_color,White
+i8,uses_fuel_type,Diesel
+i8,has_transmission,Manual
+i8,has_engine_size_L,1.8
+i8,has_mileage_KM,196741
+i8,has_price_USD,55064
+i8,has_sales_volume,7949
+i8,has_sales_classification,High
+M5,has_year,2014
+M5,sold_in_region,Asia
+M5,has_color,Black
+M5,uses_fuel_type,Diesel
+M5,has_transmission,Automatic
+M5,has_engine_size_L,1.6
+M5,has_mileage_KM,121156
+M5,has_price_USD,102778
+M5,has_sales_volume,632
+M5,has_sales_classification,Low
+X3,has_year,2016
+X3,sold_in_region,South America
+X3,has_color,White
+X3,uses_fuel_type,Diesel
+X3,has_transmission,Automatic
+X3,has_engine_size_L,1.7
+X3,has_mileage_KM,48073
+X3,has_price_USD,116482
+X3,has_sales_volume,8944
+X3,has_sales_classification,High
+i8,has_year,2019
+i8,sold_in_region,Europe
+i8,has_color,White
+i8,uses_fuel_type,Electric
+i8,has_transmission,Manual
+i8,has_engine_size_L,3.0
+i8,has_mileage_KM,35700
+i8,has_price_USD,96257
+i8,has_sales_volume,4411
+i8,has_sales_classification,Low
+3 Series,has_year,2012
+3 Series,sold_in_region,Middle East
+3 Series,has_color,White
+3 Series,uses_fuel_type,Electric
+3 Series,has_transmission,Manual
+3 Series,has_engine_size_L,2.4
+3 Series,has_mileage_KM,101595
+3 Series,has_price_USD,117995
+3 Series,has_sales_volume,500
+3 Series,has_sales_classification,Low
+i8,has_year,2016
+i8,sold_in_region,North America
+i8,has_color,Blue
+i8,uses_fuel_type,Hybrid
+i8,has_transmission,Manual
+i8,has_engine_size_L,1.9
+i8,has_mileage_KM,116863
+i8,has_price_USD,74539
+i8,has_sales_volume,8252
+i8,has_sales_classification,High
+7 Series,has_year,2020
+7 Series,sold_in_region,North America
+7 Series,has_color,Silver
+7 Series,uses_fuel_type,Diesel
+7 Series,has_transmission,Automatic
+7 Series,has_engine_size_L,3.8
+7 Series,has_mileage_KM,27403
+7 Series,has_price_USD,100015
+7 Series,has_sales_volume,8111
+7 Series,has_sales_classification,High
+5 Series,has_year,2020
+5 Series,sold_in_region,Africa
+5 Series,has_color,White
+5 Series,uses_fuel_type,Electric
+5 Series,has_transmission,Manual
+5 Series,has_engine_size_L,2.3
+5 Series,has_mileage_KM,163444
+5 Series,has_price_USD,119486
+5 Series,has_sales_volume,4668
+5 Series,has_sales_classification,Low
+X1,has_year,2017
+X1,sold_in_region,Asia
+X1,has_color,Black
+X1,uses_fuel_type,Electric
+X1,has_transmission,Automatic
+X1,has_engine_size_L,1.6
+X1,has_mileage_KM,107918
+X1,has_price_USD,34078
+X1,has_sales_volume,7291
+X1,has_sales_classification,High
+M3,has_year,2014
+M3,sold_in_region,North America
+M3,has_color,Silver
+M3,uses_fuel_type,Hybrid
+M3,has_transmission,Manual
+M3,has_engine_size_L,3.0
+M3,has_mileage_KM,154050
+M3,has_price_USD,94997
+M3,has_sales_volume,7765
+M3,has_sales_classification,High
+X5,has_year,2013
+X5,sold_in_region,Asia
+X5,has_color,Blue
+X5,uses_fuel_type,Electric
+X5,has_transmission,Manual
+X5,has_engine_size_L,2.6
+X5,has_mileage_KM,110142
+X5,has_price_USD,114844
+X5,has_sales_volume,5561
+X5,has_sales_classification,Low
+M5,has_year,2017
+M5,sold_in_region,North America
+M5,has_color,Red
+M5,uses_fuel_type,Diesel
+M5,has_transmission,Automatic
+M5,has_engine_size_L,2.6
+M5,has_mileage_KM,86900
+M5,has_price_USD,81934
+M5,has_sales_volume,9755
+M5,has_sales_classification,High
+5 Series,has_year,2017
+5 Series,sold_in_region,North America
+5 Series,has_color,Silver
+5 Series,uses_fuel_type,Electric
+5 Series,has_transmission,Manual
+5 Series,has_engine_size_L,3.1
+5 Series,has_mileage_KM,57843
+5 Series,has_price_USD,111326
+5 Series,has_sales_volume,4880
+5 Series,has_sales_classification,Low
+X5,has_year,2012
+X5,sold_in_region,Africa
+X5,has_color,Blue
+X5,uses_fuel_type,Electric
+X5,has_transmission,Manual
+X5,has_engine_size_L,3.8
+X5,has_mileage_KM,142243
+X5,has_price_USD,82677
+X5,has_sales_volume,7104
+X5,has_sales_classification,High
+X3,has_year,2015
+X3,sold_in_region,North America
+X3,has_color,Red
+X3,uses_fuel_type,Diesel
+X3,has_transmission,Automatic
+X3,has_engine_size_L,3.7
+X3,has_mileage_KM,123910
+X3,has_price_USD,88091
+X3,has_sales_volume,8635
+X3,has_sales_classification,High
+X1,has_year,2014
+X1,sold_in_region,Africa
+X1,has_color,White
+X1,uses_fuel_type,Petrol
+X1,has_transmission,Manual
+X1,has_engine_size_L,4.8
+X1,has_mileage_KM,13568
+X1,has_price_USD,62941
+X1,has_sales_volume,1113
+X1,has_sales_classification,Low
+M5,has_year,2011
+M5,sold_in_region,Europe
+M5,has_color,Grey
+M5,uses_fuel_type,Electric
+M5,has_transmission,Automatic
+M5,has_engine_size_L,3.3
+M5,has_mileage_KM,78042
+M5,has_price_USD,49507
+M5,has_sales_volume,9383
+M5,has_sales_classification,High
+7 Series,has_year,2017
+7 Series,sold_in_region,North America
+7 Series,has_color,Black
+7 Series,uses_fuel_type,Petrol
+7 Series,has_transmission,Automatic
+7 Series,has_engine_size_L,3.2
+7 Series,has_mileage_KM,58288
+7 Series,has_price_USD,101791
+7 Series,has_sales_volume,7521
+7 Series,has_sales_classification,High
+X5,has_year,2021
+X5,sold_in_region,South America
+X5,has_color,Red
+X5,uses_fuel_type,Diesel
+X5,has_transmission,Manual
+X5,has_engine_size_L,2.2
+X5,has_mileage_KM,184981
+X5,has_price_USD,47527
+X5,has_sales_volume,6273
+X5,has_sales_classification,Low
+X3,has_year,2023
+X3,sold_in_region,Middle East
+X3,has_color,White
+X3,uses_fuel_type,Electric
+X3,has_transmission,Automatic
+X3,has_engine_size_L,4.1
+X3,has_mileage_KM,194398
+X3,has_price_USD,85370
+X3,has_sales_volume,4645
+X3,has_sales_classification,Low
+M3,has_year,2015
+M3,sold_in_region,Asia
+M3,has_color,Red
+M3,uses_fuel_type,Hybrid
+M3,has_transmission,Manual
+M3,has_engine_size_L,2.0
+M3,has_mileage_KM,41514
+M3,has_price_USD,116902
+M3,has_sales_volume,8897
+M3,has_sales_classification,High
+X1,has_year,2011
+X1,sold_in_region,North America
+X1,has_color,Black
+X1,uses_fuel_type,Hybrid
+X1,has_transmission,Automatic
+X1,has_engine_size_L,3.2
+X1,has_mileage_KM,104742
+X1,has_price_USD,107465
+X1,has_sales_volume,6481
+X1,has_sales_classification,Low
+M5,has_year,2021
+M5,sold_in_region,Asia
+M5,has_color,Red
+M5,uses_fuel_type,Hybrid
+M5,has_transmission,Automatic
+M5,has_engine_size_L,3.0
+M5,has_mileage_KM,105162
+M5,has_price_USD,32076
+M5,has_sales_volume,9469
+M5,has_sales_classification,High
+M3,has_year,2014
+M3,sold_in_region,Asia
+M3,has_color,White
+M3,uses_fuel_type,Electric
+M3,has_transmission,Automatic
+M3,has_engine_size_L,3.8
+M3,has_mileage_KM,90282
+M3,has_price_USD,64049
+M3,has_sales_volume,1440
+M3,has_sales_classification,Low
+i8,has_year,2010
+i8,sold_in_region,South America
+i8,has_color,Black
+i8,uses_fuel_type,Hybrid
+i8,has_transmission,Automatic
+i8,has_engine_size_L,4.7
+i8,has_mileage_KM,16020
+i8,has_price_USD,102215
+i8,has_sales_volume,5006
+i8,has_sales_classification,Low
+i8,has_year,2021
+i8,sold_in_region,South America
+i8,has_color,Silver
+i8,uses_fuel_type,Diesel
+i8,has_transmission,Manual
+i8,has_engine_size_L,4.8
+i8,has_mileage_KM,3188
+i8,has_price_USD,64577
+i8,has_sales_volume,448
+i8,has_sales_classification,Low
+M5,has_year,2019
+M5,sold_in_region,Asia
+M5,has_color,Red
+M5,uses_fuel_type,Diesel
+M5,has_transmission,Manual
+M5,has_engine_size_L,2.1
+M5,has_mileage_KM,97294
+M5,has_price_USD,53277
+M5,has_sales_volume,4091
+M5,has_sales_classification,Low
+i8,has_year,2015
+i8,sold_in_region,Asia
+i8,has_color,White
+i8,uses_fuel_type,Hybrid
+i8,has_transmission,Automatic
+i8,has_engine_size_L,2.4
+i8,has_mileage_KM,194395
+i8,has_price_USD,118788
+i8,has_sales_volume,3384
+i8,has_sales_classification,Low
+X1,has_year,2022
+X1,sold_in_region,Middle East
+X1,has_color,Grey
+X1,uses_fuel_type,Hybrid
+X1,has_transmission,Manual
+X1,has_engine_size_L,4.3
+X1,has_mileage_KM,143013
+X1,has_price_USD,116432
+X1,has_sales_volume,4926
+X1,has_sales_classification,Low
+M5,has_year,2021
+M5,sold_in_region,South America
+M5,has_color,Grey
+M5,uses_fuel_type,Petrol
+M5,has_transmission,Automatic
+M5,has_engine_size_L,3.3
+M5,has_mileage_KM,88342
+M5,has_price_USD,108240
+M5,has_sales_volume,4561
+M5,has_sales_classification,Low
+X3,has_year,2018
+X3,sold_in_region,Middle East
+X3,has_color,White
+X3,uses_fuel_type,Petrol
+X3,has_transmission,Manual
+X3,has_engine_size_L,3.1
+X3,has_mileage_KM,33370
+X3,has_price_USD,52717
+X3,has_sales_volume,8046
+X3,has_sales_classification,High
+i8,has_year,2010
+i8,sold_in_region,Middle East
+i8,has_color,Grey
+i8,uses_fuel_type,Petrol
+i8,has_transmission,Automatic
+i8,has_engine_size_L,4.0
+i8,has_mileage_KM,98514
+i8,has_price_USD,37949
+i8,has_sales_volume,2278
+i8,has_sales_classification,Low
+M3,has_year,2020
+M3,sold_in_region,Africa
+M3,has_color,Black
+M3,uses_fuel_type,Petrol
+M3,has_transmission,Manual
+M3,has_engine_size_L,3.6
+M3,has_mileage_KM,82668
+M3,has_price_USD,86748
+M3,has_sales_volume,3929
+M3,has_sales_classification,Low
+X5,has_year,2020
+X5,sold_in_region,Middle East
+X5,has_color,White
+X5,uses_fuel_type,Hybrid
+X5,has_transmission,Automatic
+X5,has_engine_size_L,4.9
+X5,has_mileage_KM,132299
+X5,has_price_USD,35401
+X5,has_sales_volume,7110
+X5,has_sales_classification,High
+i3,has_year,2024
+i3,sold_in_region,Middle East
+i3,has_color,Red
+i3,uses_fuel_type,Petrol
+i3,has_transmission,Automatic
+i3,has_engine_size_L,3.5
+i3,has_mileage_KM,135958
+i3,has_price_USD,69578
+i3,has_sales_volume,173
+i3,has_sales_classification,Low
+M5,has_year,2019
+M5,sold_in_region,South America
+M5,has_color,White
+M5,uses_fuel_type,Diesel
+M5,has_transmission,Manual
+M5,has_engine_size_L,3.1
+M5,has_mileage_KM,192690
+M5,has_price_USD,37177
+M5,has_sales_volume,5946
+M5,has_sales_classification,Low
+X5,has_year,2021
+X5,sold_in_region,Africa
+X5,has_color,Red
+X5,uses_fuel_type,Diesel
+X5,has_transmission,Manual
+X5,has_engine_size_L,3.4
+X5,has_mileage_KM,99697
+X5,has_price_USD,60278
+X5,has_sales_volume,2913
+X5,has_sales_classification,Low
+X5,has_year,2021
+X5,sold_in_region,Middle East
+X5,has_color,Black
+X5,uses_fuel_type,Petrol
+X5,has_transmission,Automatic
+X5,has_engine_size_L,4.3
+X5,has_mileage_KM,44279
+X5,has_price_USD,96256
+X5,has_sales_volume,7627
+X5,has_sales_classification,High
+X5,has_year,2024
+X5,sold_in_region,South America
+X5,has_color,Black
+X5,uses_fuel_type,Hybrid
+X5,has_transmission,Manual
+X5,has_engine_size_L,3.6
+X5,has_mileage_KM,111661
+X5,has_price_USD,82675
+X5,has_sales_volume,2155
+X5,has_sales_classification,Low
+i8,has_year,2023
+i8,sold_in_region,Europe
+i8,has_color,Blue
+i8,uses_fuel_type,Diesel
+i8,has_transmission,Automatic
+i8,has_engine_size_L,3.8
+i8,has_mileage_KM,78573
+i8,has_price_USD,118317
+i8,has_sales_volume,7168
+i8,has_sales_classification,High
+i3,has_year,2023
+i3,sold_in_region,North America
+i3,has_color,Silver
+i3,uses_fuel_type,Petrol
+i3,has_transmission,Automatic
+i3,has_engine_size_L,4.9
+i3,has_mileage_KM,94453
+i3,has_price_USD,79039
+i3,has_sales_volume,8283
+i3,has_sales_classification,High
+5 Series,has_year,2024
+5 Series,sold_in_region,Asia
+5 Series,has_color,Blue
+5 Series,uses_fuel_type,Electric
+5 Series,has_transmission,Manual
+5 Series,has_engine_size_L,3.7
+5 Series,has_mileage_KM,157789
+5 Series,has_price_USD,86855
+5 Series,has_sales_volume,648
+5 Series,has_sales_classification,Low
+X6,has_year,2023
+X6,sold_in_region,Africa
+X6,has_color,White
+X6,uses_fuel_type,Hybrid
+X6,has_transmission,Automatic
+X6,has_engine_size_L,2.8
+X6,has_mileage_KM,84367
+X6,has_price_USD,112542
+X6,has_sales_volume,7933
+X6,has_sales_classification,High
+i3,has_year,2012
+i3,sold_in_region,Asia
+i3,has_color,White
+i3,uses_fuel_type,Hybrid
+i3,has_transmission,Manual
+i3,has_engine_size_L,3.9
+i3,has_mileage_KM,193905
+i3,has_price_USD,93508
+i3,has_sales_volume,8438
+i3,has_sales_classification,High
+X3,has_year,2021
+X3,sold_in_region,Asia
+X3,has_color,Silver
+X3,uses_fuel_type,Hybrid
+X3,has_transmission,Automatic
+X3,has_engine_size_L,3.8
+X3,has_mileage_KM,57759
+X3,has_price_USD,119692
+X3,has_sales_volume,6782
+X3,has_sales_classification,Low
+M3,has_year,2016
+M3,sold_in_region,Africa
+M3,has_color,Black
+M3,uses_fuel_type,Hybrid
+M3,has_transmission,Manual
+M3,has_engine_size_L,1.5
+M3,has_mileage_KM,113832
+M3,has_price_USD,49278
+M3,has_sales_volume,3153
+M3,has_sales_classification,Low
+i8,has_year,2013
+i8,sold_in_region,Middle East
+i8,has_color,White
+i8,uses_fuel_type,Petrol
+i8,has_transmission,Manual
+i8,has_engine_size_L,3.1
+i8,has_mileage_KM,42427
+i8,has_price_USD,44269
+i8,has_sales_volume,5887
+i8,has_sales_classification,Low
+i3,has_year,2018
+i3,sold_in_region,South America
+i3,has_color,Red
+i3,uses_fuel_type,Petrol
+i3,has_transmission,Manual
+i3,has_engine_size_L,4.1
+i3,has_mileage_KM,1428
+i3,has_price_USD,46127
+i3,has_sales_volume,608
+i3,has_sales_classification,Low
+i8,has_year,2012
+i8,sold_in_region,Middle East
+i8,has_color,Red
+i8,uses_fuel_type,Diesel
+i8,has_transmission,Automatic
+i8,has_engine_size_L,3.2
+i8,has_mileage_KM,110845
+i8,has_price_USD,100747
+i8,has_sales_volume,3291
+i8,has_sales_classification,Low
+M5,has_year,2014
+M5,sold_in_region,South America
+M5,has_color,Red
+M5,uses_fuel_type,Electric
+M5,has_transmission,Automatic
+M5,has_engine_size_L,4.2
+M5,has_mileage_KM,125379
+M5,has_price_USD,96739
+M5,has_sales_volume,3754
+M5,has_sales_classification,Low
+X5,has_year,2012
+X5,sold_in_region,Middle East
+X5,has_color,Black
+X5,uses_fuel_type,Petrol
+X5,has_transmission,Manual
+X5,has_engine_size_L,3.1
+X5,has_mileage_KM,107014
+X5,has_price_USD,57537
+X5,has_sales_volume,4125
+X5,has_sales_classification,Low
+X6,has_year,2016
+X6,sold_in_region,South America
+X6,has_color,Silver
+X6,uses_fuel_type,Hybrid
+X6,has_transmission,Automatic
+X6,has_engine_size_L,4.9
+X6,has_mileage_KM,180186
+X6,has_price_USD,46263
+X6,has_sales_volume,9762
+X6,has_sales_classification,High
+M3,has_year,2014
+M3,sold_in_region,Europe
+M3,has_color,Red
+M3,uses_fuel_type,Electric
+M3,has_transmission,Manual
+M3,has_engine_size_L,2.5
+M3,has_mileage_KM,74474
+M3,has_price_USD,65464
+M3,has_sales_volume,9390
+M3,has_sales_classification,High
+3 Series,has_year,2018
+3 Series,sold_in_region,Africa
+3 Series,has_color,Black
+3 Series,uses_fuel_type,Electric
+3 Series,has_transmission,Manual
+3 Series,has_engine_size_L,1.8
+3 Series,has_mileage_KM,117061
+3 Series,has_price_USD,54762
+3 Series,has_sales_volume,3293
+3 Series,has_sales_classification,Low
+M3,has_year,2016
+M3,sold_in_region,South America
+M3,has_color,Grey
+M3,uses_fuel_type,Electric
+M3,has_transmission,Automatic
+M3,has_engine_size_L,3.0
+M3,has_mileage_KM,102675
+M3,has_price_USD,93915
+M3,has_sales_volume,9470
+M3,has_sales_classification,High
+X6,has_year,2011
+X6,sold_in_region,Middle East
+X6,has_color,Blue
+X6,uses_fuel_type,Diesel
+X6,has_transmission,Automatic
+X6,has_engine_size_L,3.4
+X6,has_mileage_KM,27706
+X6,has_price_USD,117237
+X6,has_sales_volume,5425
+X6,has_sales_classification,Low
+i8,has_year,2013
+i8,sold_in_region,South America
+i8,has_color,Black
+i8,uses_fuel_type,Diesel
+i8,has_transmission,Manual
+i8,has_engine_size_L,2.7
+i8,has_mileage_KM,150761
+i8,has_price_USD,34193
+i8,has_sales_volume,425
+i8,has_sales_classification,Low
+X6,has_year,2018
+X6,sold_in_region,Asia
+X6,has_color,Red
+X6,uses_fuel_type,Electric
+X6,has_transmission,Manual
+X6,has_engine_size_L,2.3
+X6,has_mileage_KM,10027
+X6,has_price_USD,89970
+X6,has_sales_volume,4935
+X6,has_sales_classification,Low
+3 Series,has_year,2021
+3 Series,sold_in_region,North America
+3 Series,has_color,Black
+3 Series,uses_fuel_type,Hybrid
+3 Series,has_transmission,Automatic
+3 Series,has_engine_size_L,3.9
+3 Series,has_mileage_KM,87632
+3 Series,has_price_USD,65089
+3 Series,has_sales_volume,660
+3 Series,has_sales_classification,Low
+3 Series,has_year,2023
+3 Series,sold_in_region,Europe
+3 Series,has_color,Black
+3 Series,uses_fuel_type,Electric
+3 Series,has_transmission,Manual
+3 Series,has_engine_size_L,2.8
+3 Series,has_mileage_KM,128295
+3 Series,has_price_USD,86402
+3 Series,has_sales_volume,4266
+3 Series,has_sales_classification,Low
+M3,has_year,2011
+M3,sold_in_region,Asia
+M3,has_color,Red
+M3,uses_fuel_type,Diesel
+M3,has_transmission,Automatic
+M3,has_engine_size_L,3.7
+M3,has_mileage_KM,40915
+M3,has_price_USD,44322
+M3,has_sales_volume,2191
+M3,has_sales_classification,Low
+X3,has_year,2019
+X3,sold_in_region,Asia
+X3,has_color,Silver
+X3,uses_fuel_type,Electric
+X3,has_transmission,Automatic
+X3,has_engine_size_L,4.2
+X3,has_mileage_KM,88705
+X3,has_price_USD,111352
+X3,has_sales_volume,1932
+X3,has_sales_classification,Low
+7 Series,has_year,2018
+7 Series,sold_in_region,Middle East
+7 Series,has_color,Blue
+7 Series,uses_fuel_type,Petrol
+7 Series,has_transmission,Manual
+7 Series,has_engine_size_L,4.2
+7 Series,has_mileage_KM,94859
+7 Series,has_price_USD,50620
+7 Series,has_sales_volume,6962
+7 Series,has_sales_classification,Low
+3 Series,has_year,2019
+3 Series,sold_in_region,South America
+3 Series,has_color,Silver
+3 Series,uses_fuel_type,Hybrid
+3 Series,has_transmission,Manual
+3 Series,has_engine_size_L,2.8
+3 Series,has_mileage_KM,193021
+3 Series,has_price_USD,44950
+3 Series,has_sales_volume,1703
+3 Series,has_sales_classification,Low
+X6,has_year,2014
+X6,sold_in_region,Europe
+X6,has_color,Grey
+X6,uses_fuel_type,Diesel
+X6,has_transmission,Manual
+X6,has_engine_size_L,3.5
+X6,has_mileage_KM,178427
+X6,has_price_USD,101523
+X6,has_sales_volume,8589
+X6,has_sales_classification,High
+5 Series,has_year,2011
+5 Series,sold_in_region,Middle East
+5 Series,has_color,Red
+5 Series,uses_fuel_type,Hybrid
+5 Series,has_transmission,Automatic
+5 Series,has_engine_size_L,3.1
+5 Series,has_mileage_KM,139212
+5 Series,has_price_USD,31815
+5 Series,has_sales_volume,2011
+5 Series,has_sales_classification,Low
+7 Series,has_year,2013
+7 Series,sold_in_region,Asia
+7 Series,has_color,Red
+7 Series,uses_fuel_type,Hybrid
+7 Series,has_transmission,Manual
+7 Series,has_engine_size_L,4.5
+7 Series,has_mileage_KM,144832
+7 Series,has_price_USD,118363
+7 Series,has_sales_volume,1564
+7 Series,has_sales_classification,Low
+i3,has_year,2021
+i3,sold_in_region,South America
+i3,has_color,Red
+i3,uses_fuel_type,Electric
+i3,has_transmission,Manual
+i3,has_engine_size_L,4.6
+i3,has_mileage_KM,107985
+i3,has_price_USD,43355
+i3,has_sales_volume,945
+i3,has_sales_classification,Low
+X1,has_year,2024
+X1,sold_in_region,Europe
+X1,has_color,Red
+X1,uses_fuel_type,Petrol
+X1,has_transmission,Automatic
+X1,has_engine_size_L,2.7
+X1,has_mileage_KM,24141
+X1,has_price_USD,84346
+X1,has_sales_volume,4289
+X1,has_sales_classification,Low
+i3,has_year,2021
+i3,sold_in_region,North America
+i3,has_color,Silver
+i3,uses_fuel_type,Electric
+i3,has_transmission,Automatic
+i3,has_engine_size_L,1.8
+i3,has_mileage_KM,112862
+i3,has_price_USD,66155
+i3,has_sales_volume,3748
+i3,has_sales_classification,Low
+X1,has_year,2016
+X1,sold_in_region,Europe
+X1,has_color,Black
+X1,uses_fuel_type,Petrol
+X1,has_transmission,Manual
+X1,has_engine_size_L,2.1
+X1,has_mileage_KM,37975
+X1,has_price_USD,101753
+X1,has_sales_volume,3476
+X1,has_sales_classification,Low
+X3,has_year,2021
+X3,sold_in_region,North America
+X3,has_color,Grey
+X3,uses_fuel_type,Electric
+X3,has_transmission,Manual
+X3,has_engine_size_L,2.8
+X3,has_mileage_KM,75480
+X3,has_price_USD,68274
+X3,has_sales_volume,5759
+X3,has_sales_classification,Low
+X3,has_year,2022
+X3,sold_in_region,Middle East
+X3,has_color,Grey
+X3,uses_fuel_type,Petrol
+X3,has_transmission,Manual
+X3,has_engine_size_L,3.5
+X3,has_mileage_KM,52217
+X3,has_price_USD,78144
+X3,has_sales_volume,9420
+X3,has_sales_classification,High
+M3,has_year,2017
+M3,sold_in_region,North America
+M3,has_color,Grey
+M3,uses_fuel_type,Hybrid
+M3,has_transmission,Automatic
+M3,has_engine_size_L,3.8
+M3,has_mileage_KM,24291
+M3,has_price_USD,87604
+M3,has_sales_volume,9797
+M3,has_sales_classification,High
+M5,has_year,2024
+M5,sold_in_region,North America
+M5,has_color,Black
+M5,uses_fuel_type,Diesel
+M5,has_transmission,Manual
+M5,has_engine_size_L,2.7
+M5,has_mileage_KM,143885
+M5,has_price_USD,90388
+M5,has_sales_volume,7944
+M5,has_sales_classification,High
+7 Series,has_year,2012
+7 Series,sold_in_region,South America
+7 Series,has_color,Silver
+7 Series,uses_fuel_type,Petrol
+7 Series,has_transmission,Manual
+7 Series,has_engine_size_L,3.8
+7 Series,has_mileage_KM,93073
+7 Series,has_price_USD,102551
+7 Series,has_sales_volume,6709
+7 Series,has_sales_classification,Low
+7 Series,has_year,2023
+7 Series,sold_in_region,North America
+7 Series,has_color,Grey
+7 Series,uses_fuel_type,Diesel
+7 Series,has_transmission,Automatic
+7 Series,has_engine_size_L,4.8
+7 Series,has_mileage_KM,64153
+7 Series,has_price_USD,117121
+7 Series,has_sales_volume,4823
+7 Series,has_sales_classification,Low
+X6,has_year,2010
+X6,sold_in_region,Europe
+X6,has_color,Red
+X6,uses_fuel_type,Hybrid
+X6,has_transmission,Manual
+X6,has_engine_size_L,3.8
+X6,has_mileage_KM,128477
+X6,has_price_USD,68106
+X6,has_sales_volume,1048
+X6,has_sales_classification,Low
+i8,has_year,2013
+i8,sold_in_region,Middle East
+i8,has_color,Grey
+i8,uses_fuel_type,Petrol
+i8,has_transmission,Manual
+i8,has_engine_size_L,2.1
+i8,has_mileage_KM,119491
+i8,has_price_USD,78729
+i8,has_sales_volume,9545
+i8,has_sales_classification,High
+M5,has_year,2011
+M5,sold_in_region,North America
+M5,has_color,Grey
+M5,uses_fuel_type,Hybrid
+M5,has_transmission,Automatic
+M5,has_engine_size_L,3.5
+M5,has_mileage_KM,94375
+M5,has_price_USD,71912
+M5,has_sales_volume,2167
+M5,has_sales_classification,Low
+M5,has_year,2017
+M5,sold_in_region,South America
+M5,has_color,White
+M5,uses_fuel_type,Petrol
+M5,has_transmission,Manual
+M5,has_engine_size_L,3.4
+M5,has_mileage_KM,190609
+M5,has_price_USD,94286
+M5,has_sales_volume,3140
+M5,has_sales_classification,Low
+X6,has_year,2013
+X6,sold_in_region,South America
+X6,has_color,White
+X6,uses_fuel_type,Hybrid
+X6,has_transmission,Manual
+X6,has_engine_size_L,4.5
+X6,has_mileage_KM,94915
+X6,has_price_USD,50923
+X6,has_sales_volume,7821
+X6,has_sales_classification,High
+i8,has_year,2011
+i8,sold_in_region,Middle East
+i8,has_color,Grey
+i8,uses_fuel_type,Diesel
+i8,has_transmission,Automatic
+i8,has_engine_size_L,2.7
+i8,has_mileage_KM,144698
+i8,has_price_USD,37887
+i8,has_sales_volume,2085
+i8,has_sales_classification,Low
+X3,has_year,2023
+X3,sold_in_region,Europe
+X3,has_color,Red
+X3,uses_fuel_type,Hybrid
+X3,has_transmission,Manual
+X3,has_engine_size_L,3.0
+X3,has_mileage_KM,12922
+X3,has_price_USD,101473
+X3,has_sales_volume,8030
+X3,has_sales_classification,High
+i8,has_year,2015
+i8,sold_in_region,Middle East
+i8,has_color,Black
+i8,uses_fuel_type,Electric
+i8,has_transmission,Manual
+i8,has_engine_size_L,3.6
+i8,has_mileage_KM,46176
+i8,has_price_USD,96965
+i8,has_sales_volume,5409
+i8,has_sales_classification,Low
+X5,has_year,2015
+X5,sold_in_region,Middle East
+X5,has_color,Black
+X5,uses_fuel_type,Hybrid
+X5,has_transmission,Automatic
+X5,has_engine_size_L,3.3
+X5,has_mileage_KM,121271
+X5,has_price_USD,76799
+X5,has_sales_volume,4367
+X5,has_sales_classification,Low
+X3,has_year,2019
+X3,sold_in_region,North America
+X3,has_color,Silver
+X3,uses_fuel_type,Hybrid
+X3,has_transmission,Automatic
+X3,has_engine_size_L,4.0
+X3,has_mileage_KM,189804
+X3,has_price_USD,119927
+X3,has_sales_volume,1472
+X3,has_sales_classification,Low
+i3,has_year,2013
+i3,sold_in_region,Africa
+i3,has_color,Black
+i3,uses_fuel_type,Diesel
+i3,has_transmission,Manual
+i3,has_engine_size_L,1.6
+i3,has_mileage_KM,192509
+i3,has_price_USD,72385
+i3,has_sales_volume,455
+i3,has_sales_classification,Low
+i3,has_year,2015
+i3,sold_in_region,Asia
+i3,has_color,Silver
+i3,uses_fuel_type,Electric
+i3,has_transmission,Manual
+i3,has_engine_size_L,3.5
+i3,has_mileage_KM,68161
+i3,has_price_USD,63696
+i3,has_sales_volume,7218
+i3,has_sales_classification,High
+X6,has_year,2022
+X6,sold_in_region,Asia
+X6,has_color,White
+X6,uses_fuel_type,Electric
+X6,has_transmission,Manual
+X6,has_engine_size_L,1.9
+X6,has_mileage_KM,182027
+X6,has_price_USD,35951
+X6,has_sales_volume,3389
+X6,has_sales_classification,Low
+X5,has_year,2024
+X5,sold_in_region,Asia
+X5,has_color,Blue
+X5,uses_fuel_type,Hybrid
+X5,has_transmission,Automatic
+X5,has_engine_size_L,2.6
+X5,has_mileage_KM,120597
+X5,has_price_USD,95900
+X5,has_sales_volume,8581
+X5,has_sales_classification,High
+i8,has_year,2011
+i8,sold_in_region,Europe
+i8,has_color,Red
+i8,uses_fuel_type,Hybrid
+i8,has_transmission,Automatic
+i8,has_engine_size_L,3.8
+i8,has_mileage_KM,184765
+i8,has_price_USD,44846
+i8,has_sales_volume,1431
+i8,has_sales_classification,Low
+X5,has_year,2019
+X5,sold_in_region,Africa
+X5,has_color,Blue
+X5,uses_fuel_type,Electric
+X5,has_transmission,Manual
+X5,has_engine_size_L,2.1
+X5,has_mileage_KM,161177
+X5,has_price_USD,95908
+X5,has_sales_volume,2775
+X5,has_sales_classification,Low
+X1,has_year,2021
+X1,sold_in_region,Asia
+X1,has_color,Silver
+X1,uses_fuel_type,Diesel
+X1,has_transmission,Manual
+X1,has_engine_size_L,2.6
+X1,has_mileage_KM,84621
+X1,has_price_USD,119897
+X1,has_sales_volume,4601
+X1,has_sales_classification,Low
